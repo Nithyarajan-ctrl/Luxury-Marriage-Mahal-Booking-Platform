@@ -1,0 +1,10 @@
+{
+  "description": "Luxury platform enabling users to discover, book, and manage premium wedding venues with seamless search, booking wizard, and personalized dashboards.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
